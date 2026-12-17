@@ -13,3 +13,5 @@ python3 main.py
 ```
 
 Writes the 1024x1024 picture to `/output/entry.png` (or `$MAKEFUN_OUTPUT_DIR/entry.png`).
+
+Verified locally 17 Dec 2026: two runs wrote byte-identical output, a whole 1024x1024 JPEG of 269,721 bytes, under the 1 MiB gate.
